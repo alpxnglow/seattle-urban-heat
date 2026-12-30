@@ -372,12 +372,13 @@
       for (const id of ["prev", "next", "play", "slider"]) $(id).disabled = true;
     }
 
-    // Year ticks under the slider.
+    // Year ticks under the slider: first date of each year (skip the
+    // Dec-26 composite that starts the record).
     const ticks = $("slider-ticks");
     let lastYear = null;
     m.dates.forEach((d, i) => {
       const yr = d.date.slice(0, 4);
-      if (yr !== lastYear && d.date.slice(4, 6) === "01") {
+      if (yr !== lastYear && d.date.slice(4, 6) !== "12") {
         const s = document.createElement("span");
         s.style.left = `${(i / Math.max(1, m.dates.length - 1)) * 100}%`;
         s.textContent = `’${yr.slice(2)}`;
@@ -482,6 +483,7 @@
     }
     if (!m.dates.length) { $("date-label").textContent = "Manifest has no dates"; return; }
     state.manifest = m;
+    if (m.note) $("note").textContent = m.note;
 
     map = L.map("map", { zoomControl: true, minZoom: 3, maxZoom: 13, worldCopyJump: false, preferCanvas: true });
     map.createPane("heat").style.zIndex = 350;

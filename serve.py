@@ -2,6 +2,7 @@
 
     .venv\\Scripts\\python serve.py            # http://127.0.0.1:8000
     .venv\\Scripts\\python serve.py --port 9000
+    .venv\\Scripts\\python serve.py --dir dist   # preview the GitHub Pages demo
 
 Standard library only. Serves the web/ folder. PMTiles archives are read by
 the browser in small byte ranges, which Python's built-in http.server does not
@@ -109,19 +110,21 @@ def main():
     ap = argparse.ArgumentParser(description="Serve the LST heatmap locally.")
     ap.add_argument("--port", type=int, default=8000)
     ap.add_argument("--host", default="127.0.0.1")
+    ap.add_argument("--dir", type=Path, default=WEB_DIR, help="folder to serve (default: web/)")
     ap.add_argument("--open", action="store_true", help="open the page in a browser")
     ap.add_argument("--verbose", action="store_true", help="log every request")
     args = ap.parse_args()
 
-    if not (WEB_DIR / "tiles" / "manifest.json").exists():
+    root = args.dir.resolve()
+    if not (root / "tiles" / "manifest.json").exists():
         print("warning: web/tiles/manifest.json not found - run `python -m pipeline.make_tiles` first",
               file=sys.stderr)
 
     RangeHandler.quiet = not args.verbose
-    handler = partial(RangeHandler, directory=str(WEB_DIR))
+    handler = partial(RangeHandler, directory=str(root))
     httpd = ThreadingHTTPServer((args.host, args.port), handler)
     url = f"http://{args.host}:{args.port}/"
-    print(f"Serving {WEB_DIR} at {url}  (Ctrl+C to stop)", flush=True)
+    print(f"Serving {root} at {url}  (Ctrl+C to stop)", flush=True)
     if args.open:
         webbrowser.open(url)
     try:

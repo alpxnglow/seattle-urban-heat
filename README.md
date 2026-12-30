@@ -44,6 +44,20 @@ cmd /c mklink /J data "D:\path\to\data"
 - **Date statistics** is a table view of each date's median, percentiles and good-QC share. Click a row to jump to that date.
 - **The URL hash holds the view state**, so links can be shared. Example: `#d=20180712&area=king_county_wa&units=F&scale=date&qc=1&at=47.6062,-122.3321`. The `at` parameter opens the popup at a point.
 
+## Online demo
+
+**https://alpxnglow.github.io/urban-heat/** shows one mid-July composite per year, 2013–2021: 9 of the 415 dates, about 250 MB. The full tile set (~10 GB) is too large for GitHub, so it stays local.
+
+The demo is published from the `gh-pages` branch, which contains only the built site. To rebuild it:
+
+```powershell
+.venv\Scripts\python -m pipeline.build_demo          # copies the site + chosen tiles to dist/ (gitignored)
+.venv\Scripts\python serve.py --dir dist             # preview at http://127.0.0.1:8000
+# then commit the contents of dist/ to the gh-pages branch and push it
+```
+
+Options: `--dates 20180712 20210101 …` to pick dates explicitly, or `--around 01-15` for mid-January instead. The script stops if a file exceeds 100 MB or the site exceeds GitHub Pages' 1 GB limit.
+
 ## How it works
 
 | Step | Detail |
@@ -72,7 +86,7 @@ This compares random zoom-8 tile pixels with the source GeoTIFF: values (after t
 ## Layout
 
 ```
-pipeline/   config.py, inventory.py, study_areas.py, make_tiles.py, verify_tiles.py
+pipeline/   config.py, inventory.py, study_areas.py, make_tiles.py, verify_tiles.py, build_demo.py
 web/        index.html, style.css, app.js, vendor/ (Leaflet 1.9.4, pmtiles 4.5.0)
 serve.py    local range-capable server
 ```
