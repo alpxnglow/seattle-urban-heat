@@ -1,0 +1,254 @@
+{
+ "title": "VIIRS daytime land surface temperature (VNP21A2, 8-day, ~1 km)",
+ "lst_scale": 0.02,
+ "quant_step": 5,
+ "value_scale": 0.1,
+ "tile_format": "webp",
+ "minzoom": 3,
+ "maxzoom": 8,
+ "bounds": [
+  -127.89185,
+  22.85802,
+  -65.33372,
+  51.6066
+ ],
+ "scale": {
+  "min_c": 20,
+  "max_c": 65
+ },
+ "areas": [
+  {
+   "id": "akron_metro_oh",
+   "name": "Akron Metro, OH",
+   "bbox": [
+    -81.85,
+    40.8,
+    -81.15,
+    41.3
+   ]
+  },
+  {
+   "id": "alameda_county_ca",
+   "name": "Alameda County, CA",
+   "bbox": [
+    -122.34,
+    37.45,
+    -121.47,
+    37.91
+   ]
+  },
+  {
+   "id": "central_seattle",
+   "name": "Central Seattle",
+   "bbox": [
+    -122.36,
+    47.58,
+    -122.3,
+    47.64
+   ]
+  },
+  {
+   "id": "cleveland_metro_oh",
+   "name": "Cleveland Metro, OH",
+   "bbox": [
+    -82.55,
+    40.95,
+    -81.25,
+    41.65
+   ]
+  },
+  {
+   "id": "contra_costa_county_ca",
+   "name": "Contra Costa County, CA",
+   "bbox": [
+    -122.44,
+    37.72,
+    -121.53,
+    38.1
+   ]
+  },
+  {
+   "id": "kansas",
+   "name": "Kansas",
+   "bbox": [
+    -102.05,
+    36.99,
+    -94.59,
+    40.01
+   ]
+  },
+  {
+   "id": "king_county_wa",
+   "name": "King County, WA",
+   "bbox": [
+    -122.5561,
+    47.0734,
+    -121.0632,
+    47.7889
+   ]
+  },
+  {
+   "id": "minneapolis_mn",
+   "name": "Minneapolis, MN",
+   "bbox": [
+    -93.4374,
+    44.8791,
+    -93.0907,
+    45.0593
+   ]
+  },
+  {
+   "id": "ny_10024",
+   "name": "New York 10024",
+   "bbox": [
+    -73.987,
+    40.778,
+    -73.957,
+    40.8
+   ]
+  },
+  {
+   "id": "ny_10025",
+   "name": "New York 10025",
+   "bbox": [
+    -73.974,
+    40.792,
+    -73.947,
+    40.818
+   ]
+  },
+  {
+   "id": "oregon",
+   "name": "Oregon",
+   "bbox": [
+    -124.57,
+    41.99,
+    -116.46,
+    46.3
+   ]
+  },
+  {
+   "id": "pierce_county_wa",
+   "name": "Pierce County, WA",
+   "bbox": [
+    -122.8608,
+    46.7125,
+    -121.3693,
+    47.4228
+   ]
+  },
+  {
+   "id": "saint_paul_mn",
+   "name": "Saint Paul, MN",
+   "bbox": [
+    -93.208,
+    44.833,
+    -92.984,
+    45.001
+   ]
+  },
+  {
+   "id": "washington",
+   "name": "Washington",
+   "bbox": [
+    -124.85,
+    45.54,
+    -116.9,
+    49.05
+   ]
+  }
+ ],
+ "dates": [
+  {
+   "date": "20130712",
+   "p2": 24.11,
+   "p50": 36.11,
+   "p98": 59.51,
+   "valid_px": 35298612,
+   "good_frac": 0.5752,
+   "end": "20130719",
+   "file": "lst_20130712.pmtiles"
+  },
+  {
+   "date": "20140712",
+   "p2": 20.53,
+   "p50": 33.61,
+   "p98": 58.31,
+   "valid_px": 35236062,
+   "good_frac": 0.6119,
+   "end": "20140719",
+   "file": "lst_20140712.pmtiles"
+  },
+  {
+   "date": "20150712",
+   "p2": 20.89,
+   "p50": 35.13,
+   "p98": 55.59,
+   "valid_px": 35147630,
+   "good_frac": 0.6463,
+   "end": "20150719",
+   "file": "lst_20150712.pmtiles"
+  },
+  {
+   "date": "20160711",
+   "p2": 21.19,
+   "p50": 34.59,
+   "p98": 59.21,
+   "valid_px": 35404590,
+   "good_frac": 0.6545,
+   "end": "20160718",
+   "file": "lst_20160711.pmtiles"
+  },
+  {
+   "date": "20170712",
+   "p2": 23.21,
+   "p50": 36.31,
+   "p98": 58.83,
+   "valid_px": 35418774,
+   "good_frac": 0.6189,
+   "end": "20170719",
+   "file": "lst_20170712.pmtiles"
+  },
+  {
+   "date": "20180712",
+   "p2": 24.19,
+   "p50": 36.31,
+   "p98": 58.61,
+   "valid_px": 35327807,
+   "good_frac": 0.6563,
+   "end": "20180719",
+   "file": "lst_20180712.pmtiles"
+  },
+  {
+   "date": "20190712",
+   "p2": 21.21,
+   "p50": 35.49,
+   "p98": 58.81,
+   "valid_px": 35287499,
+   "good_frac": 0.6809,
+   "end": "20190719",
+   "file": "lst_20190712.pmtiles"
+  },
+  {
+   "date": "20200711",
+   "p2": 22.83,
+   "p50": 35.29,
+   "p98": 61.01,
+   "valid_px": 35506095,
+   "good_frac": 0.6911,
+   "end": "20200718",
+   "file": "lst_20200711.pmtiles"
+  },
+  {
+   "date": "20210712",
+   "p2": 23.63,
+   "p50": 34.93,
+   "p98": 58.63,
+   "valid_px": 35193807,
+   "good_frac": 0.6167,
+   "end": "20210719",
+   "file": "lst_20210712.pmtiles"
+  }
+ ],
+ "note": "Demo: 9 of 415 dates (one per year, 2013\u20132021)"
+}
