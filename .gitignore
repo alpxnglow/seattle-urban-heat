@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Generated tiles and any raster data — never commit
+web/tiles/
+cache/
+data/
+*.pmtiles
+*.tif
+*.tiff
+*.nc
+*.parquet
+*.tmp
