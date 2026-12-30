@@ -94,3 +94,7 @@ serve.py    local range-capable server
 Data, tiles, the cache and `.venv` are never committed (see `.gitignore`).
 
 The basemap is Esri Light Gray Canvas, which needs an internet connection. The heat layer itself is fully local.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The vendored libraries in `web/vendor/` keep their own licenses (Leaflet: BSD-2-Clause, pmtiles: BSD-3-Clause; see the LICENSE file in each folder). The VIIRS source data is not part of this repository.
